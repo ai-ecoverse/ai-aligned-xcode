@@ -322,6 +322,19 @@ macOS with Xcode. Everything else is in the base system:
 
 `ai-aligned-xcode doctor` reports all three.
 
+## Related
+
+Part of the [AI Ecoverse](https://github.com/ai-ecoverse/.github):
+
+- [ai-aligned-git](https://github.com/ai-ecoverse/ai-aligned-git) - Git wrapper: no `git add .` for agents, and their commits are attributed
+- [ai-aligned-gh](https://github.com/ai-ecoverse/ai-aligned-gh) - GitHub CLI wrapper: agent actions show up as as-a-bot[bot] on your behalf
+- [ai-aligned-zsh](https://github.com/ai-ecoverse/ai-aligned-zsh) - a zsh that parses bash the way agents expect
+- [ai-aligned-pkill](https://github.com/ai-ecoverse/ai-aligned-pkill) - GNU-semantics pkill and pgrep for agents on macOS
+- [ai-aligned-chrome](https://github.com/ai-ecoverse/ai-aligned-chrome) - keeps test browsers out of the macOS login keychain
+- [ai-aligned-bq](https://github.com/ai-ecoverse/ai-aligned-bq) - BigQuery cost guardrails: mandatory dry run, per-query cap, daily budget
+- [ai-aligned-wrangler](https://github.com/ai-ecoverse/ai-aligned-wrangler) - steers agents from wrangler to the cf CLI
+- [am-i-ai](https://github.com/ai-ecoverse/am-i-ai) - the AI coding agent detection library most of these tools bundle
+
 ## License
 
 Apache-2.0
