@@ -1661,7 +1661,7 @@ aax_shim_recorded() {
     exec 8>&- 2>/dev/null
 
     local outcome=ok
-    [ "$AAX_TIMED_OUT" = "1" ] && outcome=timeout
+    [ "$AAX_TIMED_OUT" = "1" ] && outcome="timeout"
     [ "$rc" -ne 0 ] && [ "$outcome" = "ok" ] && outcome=fail
 
     aax_record "$agent" "$(basename "$repo")" "$(aax_worktree_slug "$repo")" \

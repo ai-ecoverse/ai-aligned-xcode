@@ -465,7 +465,7 @@ if has_xcode && command -v jq >/dev/null 2>&1; then
     booted=$(/usr/bin/xcrun simctl list devices --json 2>/dev/null \
              | jq -r '[.devices[][]|select(.state=="Booted")][0].udid // empty')
     if [ -n "$booted" ]; then
-        ai-aligned-xcode reap --older-than 1s 2>&1 | grep -q "$booted" \
+        grep -q "$booted" < <(ai-aligned-xcode reap --older-than 1s 2>&1) \
             && no "reap never proposes a booted device" "$booted was listed" \
             || ok "reap never proposes a booted device"
     else

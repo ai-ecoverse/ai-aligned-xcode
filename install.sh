@@ -73,7 +73,7 @@ for tool in "${SHIMS[@]}"; do
     esac
 done
 
-if [ "$problems" -ne 0 ] || ! printf '%s' ":$PATH:" | grep -q ":$INSTALL_DIR:"; then
+if [ "$problems" -ne 0 ] || [[ ":$PATH:" != *":$INSTALL_DIR:"* ]]; then
     say ""
     warn "$INSTALL_DIR must come BEFORE /usr/bin on PATH."
     say "  Add this to your shell config, then restart your shell:"
